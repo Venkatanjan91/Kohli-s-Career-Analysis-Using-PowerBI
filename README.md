@@ -59,7 +59,7 @@ This highlights consistency and performance cycles.
 
 Kohli's Dashboard
 
-<img width="1138" height="645" alt="Screenshot 2026-01-10 200900" src="https://github.com/user-attachments/assets/0c34687e-d8ba-4ae7-b586-8547f48a5096" />
+<img width="1258" height="708" alt="Screenshot 2026-03-31 180815" src="https://github.com/user-attachments/assets/afd6242d-5507-47a7-ba20-234db0bf11dc" />
 
 ---
 
